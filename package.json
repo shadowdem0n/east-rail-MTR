@@ -1,0 +1,1 @@
+{"name":"east-rail-empty-train","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test","dev":"npm run build && node scripts/preview.mjs"}}

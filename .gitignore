@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.wrangler/
+*.env
+*.jsonl
+
+/wrangler.toml
+
+/.openai/hosting.json

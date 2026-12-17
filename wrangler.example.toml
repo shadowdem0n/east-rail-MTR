@@ -1,0 +1,10 @@
+name = "east-rail-empty-train"
+main = "dist/server/index.js"
+compatibility_date = "2025-05-05"
+[triggers]
+crons = ["* * * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "east-rail-history"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "drizzle"
